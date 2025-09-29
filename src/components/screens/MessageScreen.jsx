@@ -46,7 +46,7 @@ Your Forever Person 💕`
                         }}
                         transition={{ duration: 3, repeat: Number.POSITIVE_INFINITY }}
                     >
-                        A Special Message For You
+                        A Special Message For You mera Bby
                     </motion.h1>
                 </motion.div>
 
@@ -77,7 +77,7 @@ Your Forever Person 💕`
                             </motion.div>
 
                             <h3 className="text-2xl font-bold bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent mb-2">
-                                For You, My Cutiepiee
+                                For You, My Chikkku
                             </h3>
 
                             <p className="text-purple-300 text-sm">Click to read my message</p>
